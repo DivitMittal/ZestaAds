@@ -84,3 +84,8 @@ We provide a comprehensive set of metrics to help advertisers and publishers tra
 *   **CPM (Cost Per Mille):** Cost per thousand impressions.
 *   **CPC (Cost Per Click):** Cost per click.
 *   **CPA (Cost Per Acquisition):** Cost per acquisition.
+
+
+== License
+
+MIT, see link:LICENSE[LICENSE]. The saved news pages in `src/` (`ndtv.html`, `quint.html`) belong to their publishers and are not covered by it.
